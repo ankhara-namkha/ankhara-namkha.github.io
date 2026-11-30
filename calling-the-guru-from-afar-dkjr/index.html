@@ -202,6 +202,7 @@
       font: .88rem/1.6 var(--sans);
     }
     .endnav a { padding-block: .4rem; }
+    .topnav { padding-block: .9rem .2rem; font: .88rem/1.6 var(--sans); }
     @media (min-width: 54rem) {
       .masthead { grid-template-columns: minmax(0, 1fr) auto; }
       .event { border-inline-start: 1px solid var(--rule); padding-inline-start: 1.3rem; }
@@ -232,7 +233,7 @@
       .event { margin-top: .65em; border: 0; padding: 0; }
       .event strong, .event span { display: inline; margin-inline-end: .65em; }
       .layout { display: block; margin: 0; }
-      .contents, .endnav, .skip, .reference-note, .video-link { display: none; }
+      .contents, .endnav, .topnav, .skip, .reference-note, .video-link { display: none; }
       .part, .part:first-of-type { margin-top: 1.3em; padding-top: 1em; }
       .part h2 { font-size: 21pt; }
       .part h3 { font-size: 14pt; }
@@ -246,6 +247,7 @@
 <body>
   <a class="skip" href="#article-text">Skip to the article</a>
   <main class="page" aria-labelledby="title">
+    <nav class="topnav" aria-label="Resource navigation"><a href="/calling-the-guru-from-afar/">Calling the Guru from Afar</a></nav>
     <header class="masthead">
       <div>
         <h1 id="title">Calling the Guru <em>from Afar</em></h1>
